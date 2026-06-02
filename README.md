@@ -1,45 +1,69 @@
-# ESP32 WiFi Security Scanner
+# ESP32 WiFi Security Lab
 
-## Overview
+Embedded IoT security lab running on ESP32.
 
-The **ESP32 WiFi Security Scanner** is an embedded systems project designed to scan nearby WiFi networks and analyze their security parameters, signal strength, and channel distribution.
+## Description
 
-This project is built using the **ESP32-S3** microcontroller and the Arduino framework, and serves as a foundation for learning wireless networking, embedded development, and IoT security fundamentals.
+This project turns an ESP32-S3 into a standalone WiFi security lab that:
 
----
-
-## Objectives
-
-- Understand IEEE 802.11 WiFi scanning mechanisms
-- Analyze wireless security protocols (WPA/WPA2/WPA3)
-- Work with ESP32 embedded WiFi capabilities
-- Build a foundation for IoT security research projects
+- Creates its own WiFi network (Access Point)
+- Scans nearby WiFi networks
+- Displays results on a web dashboard
+- Exposes data through a JSON API
 
 ---
 
 ## Features
 
-✔ Scans nearby WiFi networks  
-✔ Detects hidden SSIDs  
-✔ Displays signal strength (RSSI in dBm)  
-✔ Identifies encryption type  
-✔ Shows channel usage  
-✔ Identifies strongest network  
-✔ Device hardware diagnostics  
+- Access Point mode (no router required)
+- WiFi network scanning
+- RSSI analysis
+- Encryption detection
+- Web dashboard interface
+- REST API endpoint
 
 ---
 
-## Hardware Requirements
+## Access
 
-- ESP32-S3 Development Board
+SSID: ESP32-SEC-LAB  
+Password: 12345678  
 
----
+Web: http://192.168.4.1  
 
-## Software Requirements
-
-- Arduino IDE
-- ESP32 Board Support Package
+API: http://192.168.4.1/api  
 
 ---
 
-## Project Architecture
+## Tech Stack
+
+- ESP32-S3
+- Arduino Framework
+- WiFi API
+- WebServer library
+
+---
+
+## Architecture
+
+ESP32
+ ├── Access Point
+ ├── WiFi Scanner
+ ├── Web Server
+ └── JSON API
+
+---
+
+## Future improvements
+
+- Real-time updates (WebSockets)
+- Charts (RSSI history)
+- BLE scanning integration
+- SD card logging
+- Authentication system
+
+---
+
+## Author
+
+Embedded Systems & IoT Security Enthusiast (Himself-src)
